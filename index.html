@@ -1,10 +1,9 @@
-﻿
 <!DOCTYPE html>
 <html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>T&B CLOTHING â€” Boutique & Luxury Streetwear</title>
+  <title>T&B CLOTHING — Boutique & Luxury Streetwear</title>
   <link rel="icon" type="image/png" href="assets/img/logo_white.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,10 +15,10 @@
 
   <!-- Barra Superior de Anuncios -->
   <div class="top-announcement-bar">
-    âœ¦ ColecciÃ³n Streetwear Exclusiva â€¢ EnvÃ­os a todo el paÃ­s â€¢ WhatsApp Oficial: 809-428-2906 âœ¦
+    ✦ Colección Streetwear Exclusiva • Envíos a todo el país • WhatsApp Oficial: 809-428-2906 ✦
   </div>
 
-  <!-- Header NavegaciÃ³n de la Tienda -->
+  <!-- Header Navegación de la Tienda -->
   <header class="store-header">
     <div class="store-header-inner">
       <a href="index.php" class="store-brand">
@@ -32,37 +31,22 @@
 
       <div class="store-actions">
         <a href="https://www.instagram.com/tb.clothing__/" target="_blank" class="ig-badge-link" style="display:inline-flex; align-items:center; gap:6px; font-size:0.8rem; padding:6px 12px; background:var(--bg-surface-elevated); border-radius:var(--radius-full); border:1px solid var(--border-color); color:var(--text-main); text-decoration:none;" title="Instagram Oficial">
-          ðŸ“· @tb.clothing__
+          📷 @tb.clothing__
         </a>
 
-        <!-- Slot dinÃ¡mico de usuario -->
+        <!-- Slot dinámico de usuario -->
         <div id="userActionSlot" style="display:flex; align-items:center; gap:8px;">
-          
-            
-              <a href="admin.php" class="btn btn-secondary btn-sm" style="border-color:var(--accent-gold); color:var(--accent-gold);" title="Ir al panel de administraciÃ³n y telemetrÃ­a">
-                ðŸ‘‘ Panel Admin
-              </a>
-              <a href="logout.php" class="btn btn-secondary btn-sm" title="Cerrar sesiÃ³n">
-                ðŸšª Salir
-              </a>
-            
-              <button type="button" class="btn btn-secondary btn-sm" onclick="openMyOrdersModal()" title="Ver mis compras">
-                ðŸ‘¤ 
-              </button>
-              <a href="logout.php" class="btn btn-secondary btn-sm" title="Cerrar sesiÃ³n">
-                ðŸšª Salir
-              </a>
-            
+          <button type="button" class="btn btn-secondary btn-sm" onclick="openAuthModal('login')">👤 Iniciar Sesión</button>
           
             <button type="button" class="btn btn-secondary btn-sm" onclick="openAuthModal('login')">
-              ðŸ‘¤ Iniciar SesiÃ³n
+              👤 Iniciar Sesión
             </button>
           
         </div>
 
-        <!-- BotÃ³n del Carrito -->
+        <!-- Botón del Carrito -->
         <button type="button" class="btn-cart-trigger" onclick="openCartDrawer()" title="Abrir carrito de compras">
-          <span>ðŸ›ï¸ Carrito</span>
+          <span>🛍️ Carrito</span>
           <span id="cartCountBadge" class="cart-badge-count">0</span>
         </button>
       </div>
@@ -81,14 +65,14 @@
       <div class="ig-profile-details">
         <div class="ig-profile-top-row">
           <h2 class="ig-profile-handle">
-            tb.clothing__ <span class="verified-badge">âœ“</span>
+            tb.clothing__ <span class="verified-badge">✓</span>
           </h2>
           <div class="ig-profile-actions">
             <a href="https://www.instagram.com/tb.clothing__/" target="_blank" class="btn-ig-follow">
-              ðŸ“· Seguir
+              📷 Seguir
             </a>
             <a href="https://wa.me/18094282906?text=Hola%20T%26B%20Clothing,%20quiero%20hacer%20un%20pedido" target="_blank" class="btn-ig-msg">
-              ðŸ’¬ Contactar
+              💬 Contactar
             </a>
           </div>
         </div>
@@ -96,16 +80,16 @@
         <div class="ig-profile-stats">
           <div><strong id="statItemsCount">Exclusive</strong> drops</div>
           <div><strong>100%</strong> Original</div>
-          <div><strong>24-48h</strong> EnvÃ­os</div>
+          <div><strong>24-48h</strong> Envíos</div>
         </div>
 
         <div class="ig-profile-bio">
-          <span class="bio-title">T&B CLOTHING âœ¦ Luxury Streetwear & Boutique</span>
-          <span class="bio-category">Tienda de ropa â€¢ Marca de indumentaria</span>
-          <div>ðŸ”¥ AlgodÃ³n premium pesado | Corte Oversized | Acid Wash & GrÃ¡ficos exclusivos</div>
-          <div>ðŸ‡©ðŸ‡´ EnvÃ­os a todo el paÃ­s | Pago contra entrega y transferencias</div>
+          <span class="bio-title">T&B CLOTHING ✦ Luxury Streetwear & Boutique</span>
+          <span class="bio-category">Tienda de ropa • Marca de indumentaria</span>
+          <div>🔥 Algodón premium pesado | Corte Oversized | Acid Wash & Gráficos exclusivos</div>
+          <div>🇩🇴 Envíos a todo el país | Pago contra entrega y transferencias</div>
           <a href="https://wa.me/18094282906" target="_blank" class="bio-link">
-            ðŸ”— wa.me/18094282906
+            🔗 wa.me/18094282906
           </a>
         </div>
       </div>
@@ -115,20 +99,20 @@
   <!-- Historias / Highlights de Instagram -->
   <section class="ig-stories-section">
     <div id="storiesContainer" class="ig-stories-scroll">
-      <!-- Se llena dinÃ¡micamente con las categorÃ­as estilo Instagram Stories -->
+      <!-- Se llena dinámicamente con las categorías estilo Instagram Stories -->
     </div>
   </section>
 
-  <!-- Barra de Filtros y BÃºsqueda -->
+  <!-- Barra de Filtros y Búsqueda -->
   <section id="catalogo" class="catalog-toolbar">
     <div class="toolbar-row">
       <div style="font-size:0.85rem; font-weight:700; color:var(--ig-text); display:flex; align-items:center; gap:8px;">
-        <span>ðŸ“¸ Feed de Productos Exclusivos</span>
+        <span>📸 Feed de Productos Exclusivos</span>
       </div>
 
-      <!-- Barra de BÃºsqueda RÃ¡pida -->
+      <!-- Barra de Búsqueda Rápida -->
       <div class="search-box-wrapper" style="min-width:240px; max-width:320px;">
-        <span class="search-icon">ðŸ”</span>
+        <span class="search-icon">🔍</span>
         <input type="text" id="searchStoreInput" class="search-input" placeholder="Buscar prenda en el feed...">
       </div>
     </div>
@@ -139,12 +123,12 @@
         Tallas:
       </span>
       <div id="sizePillsContainer" class="size-filter-row">
-        <!-- Generado dinÃ¡micamente -->
+        <!-- Generado dinámicamente -->
       </div>
     </div>
   </section>
 
-  <!-- CuadrÃ­cula de Productos en Venta (Feed Instagram) -->
+  <!-- Cuadrícula de Productos en Venta (Feed Instagram) -->
   <main class="products-grid" id="productsGrid">
     <!-- Se llena con store.js -->
   </main>
@@ -156,13 +140,13 @@
     <aside class="cart-drawer">
       <div class="cart-drawer-header">
         <div class="cart-drawer-title">
-          <span>ðŸ›ï¸</span> Bolsa de Compras â€¢ <span style="color:var(--ig-blue); font-size:0.85rem;">@tb.clothing__</span>
+          <span>🛍️</span> Bolsa de Compras • <span style="color:var(--ig-blue); font-size:0.85rem;">@tb.clothing__</span>
         </div>
-        <button type="button" class="cart-drawer-close" onclick="closeCartDrawer()" title="Cerrar">âœ•</button>
+        <button type="button" class="cart-drawer-close" onclick="closeCartDrawer()" title="Cerrar">✕</button>
       </div>
 
       <div class="cart-items-body" id="cartDrawerItems">
-        <!-- Items dinÃ¡micos -->
+        <!-- Items dinámicos -->
       </div>
 
       <div class="cart-drawer-footer">
@@ -171,7 +155,7 @@
           <span id="cartDrawerSubtotal">$0.00</span>
         </div>
         <div class="cart-summary-line">
-          <span>EnvÃ­o:</span>
+          <span>Envío:</span>
           <span style="color:var(--success); font-weight:700;">A coordinar / Contra entrega</span>
         </div>
         <div class="cart-summary-line total">
@@ -180,7 +164,7 @@
         </div>
 
         <button type="button" id="btnProceedCheckout" class="btn-checkout-proceed" onclick="openCheckoutModal()">
-          âš¡ Proceder al Pago (Instagram Direct)
+          ⚡ Proceder al Pago (Instagram Direct)
         </button>
 
         <div style="display:flex; justify-content:center; margin-top:10px;">
@@ -199,13 +183,13 @@
     <div class="modal-card" style="max-width: 580px;">
       <div class="modal-header">
         <h3 style="font-family:var(--font-serif); font-size:1.25rem; font-weight:800; color:var(--text-main);">
-          ðŸ›ï¸ Finalizar tu Pedido
+          🛍️ Finalizar tu Pedido
         </h3>
-        <button type="button" class="action-btn" onclick="closeCheckoutModal()">âœ•</button>
+        <button type="button" class="action-btn" onclick="closeCheckoutModal()">✕</button>
       </div>
       <div class="modal-body">
         <form id="formCheckout">
-          <!-- Resumen RÃ¡pido -->
+          <!-- Resumen Rápido -->
           <div style="background:var(--bg-surface-elevated); border:1px solid var(--border-color); border-radius:var(--radius-sm); padding:14px; margin-bottom:18px;">
             <div style="font-size:0.75rem; font-weight:800; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent-gold); margin-bottom:10px;">
               Resumen de Prendas:
@@ -221,35 +205,35 @@
           <div class="form-row">
             <div class="form-group">
               <label class="form-label" for="checkoutNombre">Nombre y Apellido *</label>
-              <input type="text" id="checkoutNombre" class="form-input" placeholder="Ej. Solin PÃ©rez" required>
+              <input type="text" id="checkoutNombre" class="form-input" placeholder="Ej. Solin Pérez" required>
             </div>
             <div class="form-group">
-              <label class="form-label" for="checkoutTelefono">WhatsApp / TelÃ©fono *</label>
+              <label class="form-label" for="checkoutTelefono">WhatsApp / Teléfono *</label>
               <input type="tel" id="checkoutTelefono" class="form-input" placeholder="Ej. 809-428-2906" required>
             </div>
           </div>
 
           <!-- Tipo de Entrega -->
           <div class="form-group" style="margin-bottom:14px;">
-            <label class="form-label">MÃ©todo de Entrega</label>
+            <label class="form-label">Método de Entrega</label>
             <div style="display:flex; gap:16px; margin-top:6px;">
               <label style="display:flex; align-items:center; gap:8px; font-size:0.875rem; cursor:pointer;">
                 <input type="radio" name="tipo_entrega" value="envio" checked style="accent-color:var(--accent-gold);">
-                ðŸšš EnvÃ­o a Domicilio
+                🚚 Envío a Domicilio
               </label>
               <label style="display:flex; align-items:center; gap:8px; font-size:0.875rem; cursor:pointer;">
                 <input type="radio" name="tipo_entrega" value="retiro" style="accent-color:var(--accent-gold);">
-                ðŸ¬ Retiro en Tienda / EstaciÃ³n
+                🏬 Retiro en Tienda / Estación
               </label>
             </div>
           </div>
 
-          <!-- DirecciÃ³n si es envÃ­o -->
+          <!-- Dirección si es envío -->
           <div id="checkoutDireccionGroup">
             <div class="form-row">
               <div class="form-group" style="flex:2;">
-                <label class="form-label" for="checkoutDireccion">DirecciÃ³n de Entrega</label>
-                <input type="text" id="checkoutDireccion" class="form-input" placeholder="Calle, sector, nÃºmero...">
+                <label class="form-label" for="checkoutDireccion">Dirección de Entrega</label>
+                <input type="text" id="checkoutDireccion" class="form-input" placeholder="Calle, sector, número...">
               </div>
               <div class="form-group" style="flex:1;">
                 <label class="form-label" for="checkoutCiudad">Ciudad</label>
@@ -258,26 +242,26 @@
             </div>
           </div>
 
-          <!-- MÃ©todo de Pago -->
+          <!-- Método de Pago -->
           <div class="form-group">
-            <label class="form-label" for="checkoutMetodoPago">MÃ©todo de Pago Preferido</label>
+            <label class="form-label" for="checkoutMetodoPago">Método de Pago Preferido</label>
             <select id="checkoutMetodoPago" class="form-select">
-              <option value="Efectivo">ðŸ’µ Efectivo (Pago contra entrega)</option>
-              <option value="Transferencia">ðŸ¦ Transferencia Bancaria (BHD, Banreservas, Popular)</option>
-              <option value="ZELL">âš¡ Zelle (ZELL)</option>
+              <option value="Efectivo">💵 Efectivo (Pago contra entrega)</option>
+              <option value="Transferencia">🏦 Transferencia Bancaria (BHD, Banreservas, Popular)</option>
+              <option value="ZELL">⚡ Zelle (ZELL)</option>
             </select>
           </div>
 
           <!-- Notas / Comentarios -->
           <div class="form-group">
             <label class="form-label" for="checkoutNotas">Notas Especiales / Instrucciones (opcional)</label>
-            <input type="text" id="checkoutNotas" class="form-input" placeholder="Ej. Entregar despuÃ©s de las 2 PM, timbre azul...">
+            <input type="text" id="checkoutNotas" class="form-input" placeholder="Ej. Entregar después de las 2 PM, timbre azul...">
           </div>
 
           <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:24px;">
             <button type="button" class="btn btn-secondary" onclick="closeCheckoutModal()">Cancelar</button>
             <button type="submit" id="btnSubmitOrder" class="btn btn-primary" style="padding:12px 24px; font-weight:800;">
-              âš¡ Confirmar y Realizar Pedido
+              ⚡ Confirmar y Realizar Pedido
             </button>
           </div>
         </form>
@@ -286,12 +270,12 @@
   </div>
 
   <!-- ==================================================== -->
-  <!-- MODAL DE Ã‰XITO DE COMPRA                             -->
+  <!-- MODAL DE ÉXITO DE COMPRA                             -->
   <!-- ==================================================== -->
   <div class="modal-overlay" id="orderSuccessModal">
     <div class="modal-card" style="max-width: 500px;">
       <div class="modal-body" id="orderSuccessContent">
-        <!-- DinÃ¡mico con botÃ³n de WhatsApp -->
+        <!-- Dinámico con botón de WhatsApp -->
       </div>
       <div style="text-align:center; padding-bottom:16px;">
         <button type="button" class="btn btn-secondary btn-sm" onclick="closeOrderSuccessModal()">
@@ -302,35 +286,35 @@
   </div>
 
   <!-- ==================================================== -->
-  <!-- MODAL DE AUTENTICACIÃ“N (LOGIN / REGISTRO)           -->
+  <!-- MODAL DE AUTENTICACIÓN (LOGIN / REGISTRO)           -->
   <!-- ==================================================== -->
   <div class="modal-overlay" id="authModal">
     <div class="modal-card" style="max-width: 440px;">
       <div class="modal-header">
         <h3 style="font-family:var(--font-serif); font-size:1.15rem; font-weight:800;">
-          âœ¦ Acceso Cliente
+          ✦ Acceso Cliente
         </h3>
-        <button type="button" class="action-btn" onclick="closeAuthModal()">âœ•</button>
+        <button type="button" class="action-btn" onclick="closeAuthModal()">✕</button>
       </div>
       <div class="modal-body">
         <div style="display:flex; background:var(--bg-surface-elevated); border-radius:var(--radius-sm); padding:4px; margin-bottom:20px; border:1px solid var(--border-subtle);">
           <button type="button" class="auth-modal-tab-btn active" style="flex:1; padding:8px; border:none; background:var(--accent-gold); color:#070709; font-weight:700; border-radius:4px; cursor:pointer;" onclick="switchModalAuthTab('login')">
-            Iniciar SesiÃ³n
+            Iniciar Sesión
           </button>
           <button type="button" class="auth-modal-tab-btn" style="flex:1; padding:8px; border:none; background:transparent; color:var(--text-muted); font-weight:700; border-radius:4px; cursor:pointer;" onclick="switchModalAuthTab('register')">
             Crear Cuenta
           </button>
         </div>
 
-        <!-- Form Iniciar SesiÃ³n -->
+        <!-- Form Iniciar Sesión -->
         <form id="modalFormLogin">
           <div class="form-group" style="margin-bottom:14px;">
-            <label class="form-label">Correo ElectrÃ³nico</label>
+            <label class="form-label">Correo Electrónico</label>
             <input type="email" id="modalLoginEmail" class="form-input" placeholder="cliente@correo.com" required>
           </div>
           <div class="form-group" style="margin-bottom:20px;">
-            <label class="form-label">ContraseÃ±a</label>
-            <input type="password" id="modalLoginPass" class="form-input" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required>
+            <label class="form-label">Contraseña</label>
+            <input type="password" id="modalLoginPass" class="form-input" placeholder="••••••••" required>
           </div>
           <button type="submit" class="btn btn-primary btn-block" style="padding:12px; font-weight:800;">
             Entrar
@@ -344,12 +328,12 @@
             <input type="text" id="modalRegNombre" class="form-input" placeholder="Ej. Carlos Mendoza" required>
           </div>
           <div class="form-group" style="margin-bottom:12px;">
-            <label class="form-label">Correo ElectrÃ³nico</label>
+            <label class="form-label">Correo Electrónico</label>
             <input type="email" id="modalRegEmail" class="form-input" placeholder="carlos@correo.com" required>
           </div>
           <div class="form-row" style="margin-bottom:12px;">
             <div class="form-group">
-              <label class="form-label">TelÃ©fono / WhatsApp</label>
+              <label class="form-label">Teléfono / WhatsApp</label>
               <input type="tel" id="modalRegTel" class="form-input" placeholder="809-000-0000">
             </div>
             <div class="form-group">
@@ -358,12 +342,12 @@
             </div>
           </div>
           <div class="form-group" style="margin-bottom:12px;">
-            <label class="form-label">DirecciÃ³n habitual</label>
+            <label class="form-label">Dirección habitual</label>
             <input type="text" id="modalRegDir" class="form-input" placeholder="Calle, sector...">
           </div>
           <div class="form-group" style="margin-bottom:20px;">
-            <label class="form-label">ContraseÃ±a (mÃ­n. 6 caracteres)</label>
-            <input type="password" id="modalRegPass" class="form-input" minlength="6" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required>
+            <label class="form-label">Contraseña (mín. 6 caracteres)</label>
+            <input type="password" id="modalRegPass" class="form-input" minlength="6" placeholder="••••••••" required>
           </div>
           <button type="submit" class="btn btn-primary btn-block" style="padding:12px; font-weight:800;">
             Crear mi Cuenta
@@ -380,9 +364,9 @@
     <div class="modal-card" style="max-width: 520px;">
       <div class="modal-header">
         <h3 style="font-family:var(--font-serif); font-size:1.2rem; font-weight:800;">
-          ðŸ“¦ Mis Compras & Pedidos
+          📦 Mis Compras & Pedidos
         </h3>
-        <button type="button" class="action-btn" onclick="closeMyOrdersModal()">âœ•</button>
+        <button type="button" class="action-btn" onclick="closeMyOrdersModal()">✕</button>
       </div>
       <div class="modal-body">
         <div id="myOrdersList"></div>
@@ -402,34 +386,34 @@
 
       <div>
         <div style="font-size:0.8rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-gold); margin-bottom:12px;">
-          AtenciÃ³n al Cliente
+          Atención al Cliente
         </div>
         <div style="font-size:0.85rem; color:var(--text-muted); line-height:1.8;">
-          <div>ðŸ“ž WhatsApp: <strong>809-428-2906</strong></div>
-          <div>ðŸ“· Instagram: <a href="https://www.instagram.com/tb.clothing__/" target="_blank" style="color:var(--accent-gold); text-decoration:none;">@tb.clothing__</a></div>
-          <div>ðŸšš EnvÃ­os a todo el territorio nacional</div>
+          <div>📞 WhatsApp: <strong>809-428-2906</strong></div>
+          <div>📷 Instagram: <a href="https://www.instagram.com/tb.clothing__/" target="_blank" style="color:var(--accent-gold); text-decoration:none;">@tb.clothing__</a></div>
+          <div>🚚 Envíos a todo el territorio nacional</div>
         </div>
       </div>
 
       <div>
         <div style="font-size:0.8rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-gold); margin-bottom:12px;">
-          MÃ©todos de Pago
+          Métodos de Pago
         </div>
         <div style="font-size:0.85rem; color:var(--text-muted); line-height:1.8;">
-          <div>âœ“ Efectivo contra entrega</div>
-          <div>âœ“ Transferencias bancarias directas</div>
-          <div>âœ“ Pagos internacionales vÃ­a Zelle</div>
+          <div>✓ Efectivo contra entrega</div>
+          <div>✓ Transferencias bancarias directas</div>
+          <div>✓ Pagos internacionales vía Zelle</div>
         </div>
       </div>
     </div>
 
     <div class="footer-bottom-bar">
       <div>
-        Â© 2026 T&B Clothing. Todos los derechos reservados.
+        © 2026 T&B Clothing. Todos los derechos reservados.
       </div>
       <div>
         <a href="admin.php" class="footer-admin-link">
-          ðŸ”’ Acceso Administrativo (TelemetrÃ­a & Ventas)
+          🔒 Acceso Administrativo (Telemetría & Ventas)
         </a>
       </div>
     </div>
@@ -441,4 +425,3 @@
   <script src="assets/js/store.js?v=1"></script>
 </body>
 </html>
-

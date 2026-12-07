@@ -1,16 +1,16 @@
-﻿
+
 <!DOCTYPE html>
 <html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>T&B CLOTHING â€” Panel Administrador & TelemetrÃ­a</title>
+  <title>T&B CLOTHING — Panel Administrador & Telemetría</title>
   <link rel="icon" type="image/png" href="assets/img/logo_white.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css?v=5">
-<script>(async()=>{try{const r=await fetch('api.php?action=auth_me');const j=await r.json();if(!j.logged_in||!j.user||j.user.rol!=='admin'){window.location.href='login.html';}}catch{window.location.href='login.html';}})();</script>
+<script>(async()=>{try{const r=await fetch("api.php?action=auth_me");const j=await r.json();if(!j.logged_in||!j.user||j.user.rol!=="admin"){window.location.href="login.html?error=admin_required";}}catch{window.location.href="login.html";}})();</script>
 </head>
 <body>
 
@@ -22,9 +22,9 @@
         <div>
           <h1 class="brand-title">T&B CLOTHING <span style="font-size:0.55em; color:var(--accent-gold); font-weight:700; letter-spacing:0.05em; vertical-align:middle; margin-left:8px;">[ADMIN]</span></h1>
           <div class="brand-subtitle">
-            <span class="live-badge"></span> Streetwear & Boutique â€¢ Panel de Control & TelemetrÃ­a
+            <span class="live-badge"></span> Streetwear & Boutique • Panel de Control & Telemetría
             <a href="https://www.instagram.com/tb.clothing__/" target="_blank" class="ig-badge-link" title="Abrir Instagram oficial de T&B Clothing">
-              ðŸ“· @tb.clothing__
+              📷 @tb.clothing__
             </a>
           </div>
         </div>
@@ -32,64 +32,64 @@
 
       <div class="header-actions">
         <div style="display:flex; align-items:center; gap:8px; background:var(--bg-surface-elevated); padding:6px 12px; border-radius:var(--radius-sm); border:1px solid var(--border-color); font-size:0.825rem; font-weight:600; color:var(--accent-gold);">
-          <span>ðŸ‘‘ <?= htmlspecialchars($currentUser['nombre'] ?? 'Admin') ?></span>
+          <span>👑 <?= htmlspecialchars($currentUser['nombre'] ?? 'Admin') ?></span>
         </div>
-        <a href="index.php" class="btn btn-secondary btn-sm" title="Ir a la tienda pÃºblica con carrito">
-          ðŸ›ï¸ Ver Tienda Web
+        <a href="index.php" class="btn btn-secondary btn-sm" title="Ir a la tienda pública con carrito">
+          🛍️ Ver Tienda Web
         </a>
         <button id="btnThemeToggle" class="btn btn-secondary btn-sm" type="button">
-          â˜€ï¸ Modo Claro
+          ☀️ Modo Claro
         </button>
         <div style="display:flex; gap:6px;">
           <a id="btnExportCurrent" href="api.php?action=export_csv&tab=ventas" class="btn btn-secondary btn-sm" title="Descargar datos en CSV/Excel">
-            ðŸ“¥ Exportar Excel
+            📥 Exportar Excel
           </a>
         </div>
-        <a href="logout.php" class="btn btn-secondary btn-sm" style="color:var(--danger);" title="Cerrar sesiÃ³n de administrador">
-          ðŸšª Salir
+        <a href="logout.php" class="btn btn-secondary btn-sm" style="color:var(--danger);" title="Cerrar sesión de administrador">
+          🚪 Salir
         </a>
       </div>
     </header>
 
-    <!-- Navigation Tabs (PestaÃ±as del Documento) -->
+    <!-- Navigation Tabs (Pestañas del Documento) -->
     <nav class="nav-tabs" role="tablist">
       <button type="button" class="nav-tab-btn active" data-tab="tab-resumen">
-        ðŸ“Š Resumen General
+        📊 Resumen General
       </button>
       <button type="button" class="nav-tab-btn" data-tab="tab-ventas">
-        ðŸ›ï¸ Ventas
+        🛍️ Ventas
       </button>
       <button type="button" class="nav-tab-btn" data-tab="tab-inventario">
-        ðŸ“¦ Inventario (<span id="tabCountInventario">53</span>)
+        📦 Inventario (<span id="tabCountInventario">53</span>)
       </button>
       <button type="button" class="nav-tab-btn" data-tab="tab-gastos">
-        ðŸ’¸ Gastos (<span id="tabCountGastos">0</span>)
+        💸 Gastos (<span id="tabCountGastos">0</span>)
       </button>
       <button type="button" class="nav-tab-btn" data-tab="tab-proveedores">
-        ðŸšš Proveedores (<span id="tabCountProveedores">1</span>)
+        🚚 Proveedores (<span id="tabCountProveedores">1</span>)
       </button>
     </nav>
 
     <!-- ==================================================== -->
-    <!-- PESTAÃ‘A 1: RESUMEN GENERAL                           -->
+    <!-- PESTAÑA 1: RESUMEN GENERAL                           -->
     <!-- ==================================================== -->
     <section id="tab-resumen" class="tab-content-pane active">
       <!-- Instagram Lookbook Banner -->
       <div class="lookbook-banner">
         <div>
           <span style="font-size:0.75rem; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent-gold); display:block; margin-bottom:6px;">
-            âœ¦ COLECCIÃ“N EXCLUSIVA STREETWEAR
+            ✦ COLECCIÓN EXCLUSIVA STREETWEAR
           </span>
           <h2 class="lookbook-header-title">ESTILO & CALIDAD T&B CLOTHING</h2>
           <p class="lookbook-sub">
-            Prendas seleccionadas con corte oversized, acabados vintage acid wash y grÃ¡ficos exclusivos de la serie Majestik y Casual Collection.
+            Prendas seleccionadas con corte oversized, acabados vintage acid wash y gráficos exclusivos de la serie Majestik y Casual Collection.
           </p>
           <div style="display:flex; gap:10px; flex-wrap:wrap;">
             <a href="https://www.instagram.com/tb.clothing__/" target="_blank" class="btn btn-primary btn-sm">
-              ðŸ“· Visitar Instagram @tb.clothing__
+              📷 Visitar Instagram @tb.clothing__
             </a>
             <button type="button" class="btn btn-secondary btn-sm" onclick="document.querySelector('.nav-tab-btn[data-tab=\'tab-ventas\']').click()">
-              âš¡ Nueva Venta
+              ⚡ Nueva Venta
             </button>
           </div>
         </div>
@@ -101,13 +101,13 @@
 
       <!-- Bloque 1: Finanzas & Ganancias -->
       <h3 style="font-size:0.825rem; font-weight:800; color:var(--text-muted); text-transform:uppercase; margin-bottom:14px; letter-spacing:0.08em;">
-        DesempeÃ±o Financiero
+        Desempeño Financiero
       </h3>
       <div class="kpis-grid" style="margin-bottom: 24px;">
         <div class="kpi-card highlight-sales">
           <div class="kpi-top">
             <span class="kpi-label">Ventas Registradas</span>
-            <div class="kpi-icon icon-sales">ðŸ’µ</div>
+            <div class="kpi-icon icon-sales">💵</div>
           </div>
           <div class="kpi-value" id="resumenVentas">$0.00</div>
           <div class="kpi-sub" id="resumenVentasSub">0 ventas</div>
@@ -115,17 +115,17 @@
 
         <div class="kpi-card highlight-cost">
           <div class="kpi-top">
-            <span class="kpi-label">Costo MercancÃ­a Vendida</span>
-            <div class="kpi-icon icon-cost">ðŸ·ï¸</div>
+            <span class="kpi-label">Costo Mercancía Vendida</span>
+            <div class="kpi-icon icon-cost">🏷️</div>
           </div>
           <div class="kpi-value" id="resumenCosto">$0.00</div>
-          <div class="kpi-sub">InversiÃ³n en prendas vendidas</div>
+          <div class="kpi-sub">Inversión en prendas vendidas</div>
         </div>
 
         <div class="kpi-card highlight-profit">
           <div class="kpi-top">
             <span class="kpi-label">Ganancia Bruta</span>
-            <div class="kpi-icon icon-profit">ðŸ“ˆ</div>
+            <div class="kpi-icon icon-profit">📈</div>
           </div>
           <div class="kpi-value" id="resumenGananciaBruta" style="color:var(--accent-gold);">$0.00</div>
           <div class="kpi-sub" style="color:var(--accent-gold);">Venta total menos costo</div>
@@ -134,19 +134,19 @@
         <div class="kpi-card highlight-pending">
           <div class="kpi-top">
             <span class="kpi-label">Gastos del Negocio</span>
-            <div class="kpi-icon icon-pending">ðŸ§¾</div>
+            <div class="kpi-icon icon-pending">🧾</div>
           </div>
           <div class="kpi-value" id="resumenGastos" style="color:var(--danger);">$0.00</div>
-          <div class="kpi-sub">EnvÃ­os, publicidad, empaques</div>
+          <div class="kpi-sub">Envíos, publicidad, empaques</div>
         </div>
 
         <div class="kpi-card highlight-profit" style="grid-column: span 1 / -1;">
           <div class="kpi-top">
             <span class="kpi-label">Ganancia Neta Real (En Bolsillo)</span>
-            <div class="kpi-icon icon-profit">ðŸ’°</div>
+            <div class="kpi-icon icon-profit">💰</div>
           </div>
           <div class="kpi-value" id="resumenGananciaNeta" style="color:var(--accent-gold); font-size: 2.2rem;">$0.00</div>
-          <div class="kpi-sub" style="color:var(--accent-gold);">Ganancia neta despuÃ©s de restar todos los gastos</div>
+          <div class="kpi-sub" style="color:var(--accent-gold);">Ganancia neta después de restar todos los gastos</div>
         </div>
       </div>
 
@@ -158,7 +158,7 @@
         <div class="kpi-card">
           <div class="kpi-top">
             <span class="kpi-label">Unidades Disponibles</span>
-            <div class="kpi-icon icon-sales">ðŸ“¦</div>
+            <div class="kpi-icon icon-sales">📦</div>
           </div>
           <div class="kpi-value" id="resumenStockUds">0 uds</div>
           <div class="kpi-sub">Prendas en bodega listas</div>
@@ -167,7 +167,7 @@
         <div class="kpi-card">
           <div class="kpi-top">
             <span class="kpi-label">Valor al Costo</span>
-            <div class="kpi-icon icon-cost">ðŸ·ï¸</div>
+            <div class="kpi-icon icon-cost">🏷️</div>
           </div>
           <div class="kpi-value" id="resumenStockCosto">$0.00</div>
           <div class="kpi-sub">Capital invertido en stock</div>
@@ -176,7 +176,7 @@
         <div class="kpi-card">
           <div class="kpi-top">
             <span class="kpi-label">Valor Potencial de Venta</span>
-            <div class="kpi-icon icon-sales">ðŸ·ï¸</div>
+            <div class="kpi-icon icon-sales">🏷️</div>
           </div>
           <div class="kpi-value" id="resumenStockVenta">$0.00</div>
           <div class="kpi-sub">Ingreso estimado total</div>
@@ -185,7 +185,7 @@
         <div class="kpi-card highlight-profit">
           <div class="kpi-top">
             <span class="kpi-label">Ganancia Proyectada Inventario</span>
-            <div class="kpi-icon icon-profit">âœ¨</div>
+            <div class="kpi-icon icon-profit">✨</div>
           </div>
           <div class="kpi-value" id="resumenGananciaProyectada" style="color:var(--accent-gold);">$0.00</div>
           <div class="kpi-sub" style="color:var(--accent-gold);">Por generar al liquidar stock</div>
@@ -194,37 +194,37 @@
         <div class="kpi-card highlight-pending">
           <div class="kpi-top">
             <span class="kpi-label">Pendiente por Cobrar</span>
-            <div class="kpi-icon icon-pending">â³</div>
+            <div class="kpi-icon icon-pending">⏳</div>
           </div>
           <div class="kpi-value" id="resumenPendienteCobro" style="color:var(--warning);">$0.00</div>
           <div class="kpi-sub" id="resumenPendientesCount" style="color:var(--warning);">0 pedidos sin cobrar</div>
         </div>
       </div>
 
-      <!-- MÃ©tricas Top Prendas y MÃ©todos -->
+      <!-- Métricas Top Prendas y Métodos -->
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 20px;">
         <div class="panel">
           <div class="panel-header">
-            <h4 class="panel-title">ðŸ”¥ Top Prendas MÃ¡s Vendidas</h4>
+            <h4 class="panel-title">🔥 Top Prendas Más Vendidas</h4>
           </div>
           <div class="panel-body" id="resumenTopPrendas">
-            <!-- DinÃ¡mico -->
+            <!-- Dinámico -->
           </div>
         </div>
 
         <div class="panel">
           <div class="panel-header">
-            <h4 class="panel-title">ðŸ’³ MÃ©todos de Pago MÃ¡s Usados</h4>
+            <h4 class="panel-title">💳 Métodos de Pago Más Usados</h4>
           </div>
           <div class="panel-body" id="resumenMetodosPago">
-            <!-- DinÃ¡mico -->
+            <!-- Dinámico -->
           </div>
         </div>
       </div>
     </section>
 
     <!-- ==================================================== -->
-    <!-- PESTAÃ‘A 2: VENTAS                                    -->
+    <!-- PESTAÑA 2: VENTAS                                    -->
     <!-- ==================================================== -->
     <section id="tab-ventas" class="tab-content-pane">
       <main class="main-grid">
@@ -232,7 +232,7 @@
         <aside>
           <div class="panel">
             <div class="panel-header">
-              <h2 class="panel-title">âš¡ Registrar Venta</h2>
+              <h2 class="panel-title">⚡ Registrar Venta</h2>
             </div>
             <div class="panel-body">
               <form id="formNewSale" autocomplete="off">
@@ -296,13 +296,13 @@
                   <div class="form-group">
                     <label class="form-label" for="estado">Estado</label>
                     <select id="estado" class="form-select">
-                      <option value="Pagado">âœ“ Pagado</option>
-                      <option value="Pendiente">â³ Pendiente</option>
+                      <option value="Pagado">✓ Pagado</option>
+                      <option value="Pendiente">⏳ Pendiente</option>
                     </select>
                   </div>
 
                   <div class="form-group">
-                    <label class="form-label" for="metodo_pago">MÃ©todo de Pago</label>
+                    <label class="form-label" for="metodo_pago">Método de Pago</label>
                     <select id="metodo_pago" class="form-select">
                       <option value="Efectivo">Efectivo</option>
                       <option value="ZELL">Zelle (ZELL)</option>
@@ -316,17 +316,17 @@
                 <div class="form-group" style="display:flex; align-items:center; gap:8px; margin: 12px 0;">
                   <input type="checkbox" id="descontar_stock" checked style="width:16px; height:16px; accent-color:var(--accent-gold);">
                   <label for="descontar_stock" style="font-size:0.85rem; cursor:pointer;">
-                    Descontar automÃ¡ticamente del inventario
+                    Descontar automáticamente del inventario
                   </label>
                 </div>
 
                 <div class="form-group">
-                  <label class="form-label" for="notas">Notas / EnvÃ­o (opcional)</label>
-                  <input type="text" id="notas" class="form-input" placeholder="Ej. Entregar en estaciÃ³n, envÃ­o domicilio...">
+                  <label class="form-label" for="notas">Notas / Envío (opcional)</label>
+                  <input type="text" id="notas" class="form-input" placeholder="Ej. Entregar en estación, envío domicilio...">
                 </div>
 
                 <button type="submit" class="btn btn-primary btn-block" style="padding: 12px; margin-top: 8px;">
-                  âš¡ Registrar Venta
+                  ⚡ Registrar Venta
                 </button>
               </form>
             </div>
@@ -342,23 +342,23 @@
                   Todos <span class="pill-count" id="countTodos">0</span>
                 </button>
                 <button type="button" class="filter-pill" data-filter="Pendiente">
-                  â³ Pendientes <span class="pill-count" id="countPendientes">0</span>
+                  ⏳ Pendientes <span class="pill-count" id="countPendientes">0</span>
                 </button>
                 <button type="button" class="filter-pill" data-filter="Pagado">
-                  âœ“ Pagados <span class="pill-count" id="countPagados">0</span>
+                  ✓ Pagados <span class="pill-count" id="countPagados">0</span>
                 </button>
                 <button type="button" class="filter-pill filter-pill-anulado" data-filter="Anulado">
-                  ðŸš« Anulados <span class="pill-count" id="countAnulados">0</span>
+                  🚫 Anulados <span class="pill-count" id="countAnulados">0</span>
                 </button>
               </div>
 
               <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
                 <div class="search-box-wrapper">
-                  <span class="search-icon">ðŸ”</span>
+                  <span class="search-icon">🔍</span>
                   <input type="text" id="searchInput" class="search-input" placeholder="Buscar cliente, prenda, talla...">
                 </div>
                 <button type="button" class="btn btn-pdf btn-sm" onclick="openPdfModal()" title="Generar reporte PDF de ventas con rango de fechas">
-                  ðŸ“„ Reporte PDF
+                  📄 Reporte PDF
                 </button>
               </div>
             </div>
@@ -378,27 +378,27 @@
                   </tr>
                 </thead>
                 <tbody id="salesTableBody">
-                  <!-- Se llena dinÃ¡micamente -->
+                  <!-- Se llena dinámicamente -->
                 </tbody>
               </table>
             </div>
 
-            <!-- PaginaciÃ³n de Ventas (Padin) -->
+            <!-- Paginación de Ventas (Padin) -->
             <div class="pagination-wrapper" id="salesPaginationWrapper">
               <div class="pagination-info">
-                <span id="salesPaginationInfo">Mostrando 0â€“0 de 0 ventas</span>
+                <span id="salesPaginationInfo">Mostrando 0–0 de 0 ventas</span>
                 <div class="pagination-limit-selector">
                   <label for="salesPageSizeSelect">Mostrar:</label>
                   <select id="salesPageSizeSelect" class="form-select-sm">
-                    <option value="15" selected>15 por pÃ¡g.</option>
-                    <option value="20">20 por pÃ¡g.</option>
-                    <option value="50">50 por pÃ¡g.</option>
+                    <option value="15" selected>15 por pág.</option>
+                    <option value="20">20 por pág.</option>
+                    <option value="50">50 por pág.</option>
                     <option value="all">Todas</option>
                   </select>
                 </div>
               </div>
               <div class="pagination-controls" id="salesPaginationControls">
-                <!-- Botones de pÃ¡gina dinÃ¡micos -->
+                <!-- Botones de página dinámicos -->
               </div>
             </div>
           </div>
@@ -407,19 +407,19 @@
     </section>
 
     <!-- ==================================================== -->
-    <!-- PESTAÃ‘A 3: INVENTARIO                                -->
+    <!-- PESTAÑA 3: INVENTARIO                                -->
     <!-- ==================================================== -->
     <section id="tab-inventario" class="tab-content-pane">
       <div class="panel">
         <div class="table-controls">
           <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
             <div class="search-box-wrapper" style="max-width:300px;">
-              <span class="search-icon">ðŸ”</span>
+              <span class="search-icon">🔍</span>
               <input type="text" id="searchInventory" class="search-input" placeholder="Buscar prenda, color, talla...">
             </div>
 
             <select id="filterInvCategoria" class="form-select" style="width:auto; padding:8px 14px;">
-              <option value="todos">Todas las categorÃ­as</option>
+              <option value="todos">Todas las categorías</option>
               <option value="Polo">Polos</option>
               <option value="Sudadera">Sudaderas</option>
             </select>
@@ -432,7 +432,7 @@
           </div>
 
           <button type="button" class="btn btn-primary btn-sm" onclick="openNewInventoryModal()">
-            âž• Nueva Prenda al Inventario
+            ➕ Nueva Prenda al Inventario
           </button>
         </div>
 
@@ -443,7 +443,7 @@
                 <th style="width:50px;">Foto</th>
                 <th>SKU</th>
                 <th>Prenda / Modelo</th>
-                <th>CategorÃ­a</th>
+                <th>Categoría</th>
                 <th>Talla</th>
                 <th>Color</th>
                 <th>Costo</th>
@@ -454,7 +454,7 @@
               </tr>
             </thead>
             <tbody id="inventoryTableBody">
-              <!-- DinÃ¡mico -->
+              <!-- Dinámico -->
             </tbody>
           </table>
         </div>
@@ -462,7 +462,7 @@
     </section>
 
     <!-- ==================================================== -->
-    <!-- PESTAÃ‘A 4: GASTOS DEL NEGOCIO                         -->
+    <!-- PESTAÑA 4: GASTOS DEL NEGOCIO                         -->
     <!-- ==================================================== -->
     <section id="tab-gastos" class="tab-content-pane">
       <div class="main-grid" style="grid-template-columns: 360px 1fr;">
@@ -470,7 +470,7 @@
         <aside>
           <div class="panel">
             <div class="panel-header">
-              <h2 class="panel-title">ðŸ’¸ Registrar Gasto</h2>
+              <h2 class="panel-title">💸 Registrar Gasto</h2>
             </div>
             <div class="panel-body">
               <form id="formNewGasto">
@@ -480,19 +480,19 @@
                 </div>
 
                 <div class="form-group">
-                  <label class="form-label">CategorÃ­a</label>
+                  <label class="form-label">Categoría</label>
                   <select id="gasto_categoria" class="form-select">
                     <option value="Publicidad">Publicidad (Instagram/TikTok)</option>
-                    <option value="EnvÃ­os">EnvÃ­os / Domicilios</option>
+                    <option value="Envíos">Envíos / Domicilios</option>
                     <option value="Empaques">Bolsas / Empaques / Stickers</option>
-                    <option value="MercancÃ­a">Compra MercancÃ­a Extra</option>
+                    <option value="Mercancía">Compra Mercancía Extra</option>
                     <option value="Operativo">Transporte / Operativo</option>
                     <option value="Otro">Otro gasto</option>
                   </select>
                 </div>
 
                 <div class="form-group">
-                  <label class="form-label">DescripciÃ³n del Gasto</label>
+                  <label class="form-label">Descripción del Gasto</label>
                   <input type="text" id="gasto_descripcion" class="form-input" placeholder="Ej. Pauta Instagram, fundas boutique..." required>
                 </div>
 
@@ -503,7 +503,7 @@
                   </div>
 
                   <div class="form-group">
-                    <label class="form-label">MÃ©todo Pago</label>
+                    <label class="form-label">Método Pago</label>
                     <select id="gasto_metodo" class="form-select">
                       <option value="Efectivo">Efectivo</option>
                       <option value="Transferencia">Transferencia</option>
@@ -524,7 +524,7 @@
                 </div>
 
                 <button type="submit" class="btn btn-primary btn-block" style="padding: 12px; margin-top: 8px;">
-                  ðŸ’¸ Guardar Gasto
+                  💸 Guardar Gasto
                 </button>
               </form>
             </div>
@@ -545,16 +545,16 @@
                 <thead>
                   <tr>
                     <th>Fecha</th>
-                    <th>CategorÃ­a</th>
-                    <th>DescripciÃ³n</th>
+                    <th>Categoría</th>
+                    <th>Descripción</th>
                     <th>Monto</th>
-                    <th>MÃ©todo</th>
+                    <th>Método</th>
                     <th>Proveedor</th>
                     <th style="text-align:right;">Acciones</th>
                   </tr>
                 </thead>
                 <tbody id="gastosTableBody">
-                  <!-- DinÃ¡mico -->
+                  <!-- Dinámico -->
                 </tbody>
               </table>
             </div>
@@ -564,7 +564,7 @@
     </section>
 
     <!-- ==================================================== -->
-    <!-- PESTAÃ‘A 5: PROVEEDORES                               -->
+    <!-- PESTAÑA 5: PROVEEDORES                               -->
     <!-- ==================================================== -->
     <section id="tab-proveedores" class="tab-content-pane">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:12px;">
@@ -572,12 +572,12 @@
           Directorio de Proveedores
         </h2>
         <button type="button" class="btn btn-primary btn-sm" onclick="openNewProveedorModal()">
-          âž• AÃ±adir Proveedor
+          ➕ Añadir Proveedor
         </button>
       </div>
 
       <div class="proveedores-grid" id="proveedoresGrid">
-        <!-- Tarjetas dinÃ¡micas -->
+        <!-- Tarjetas dinámicas -->
       </div>
     </section>
   </div>
@@ -588,8 +588,8 @@
   <div class="modal-overlay" id="editModal">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">âœï¸ Editar Venta</h3>
-        <button type="button" class="action-btn" onclick="closeEditModal()">âœ•</button>
+        <h3 style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">✏️ Editar Venta</h3>
+        <button type="button" class="action-btn" onclick="closeEditModal()">✕</button>
       </div>
       <div class="modal-body">
         <form id="editForm">
@@ -634,15 +634,15 @@
             <div class="form-group">
               <label class="form-label">Estado</label>
               <select id="edit_estado" class="form-select">
-                <option value="Pagado">âœ“ Pagado</option>
-                <option value="Pendiente">â³ Pendiente</option>
-                <option value="Anulado">ðŸš« Anulado (Devuelve stock)</option>
+                <option value="Pagado">✓ Pagado</option>
+                <option value="Pendiente">⏳ Pendiente</option>
+                <option value="Anulado">🚫 Anulado (Devuelve stock)</option>
               </select>
             </div>
           </div>
 
           <div class="form-group">
-            <label class="form-label">MÃ©todo de Pago</label>
+            <label class="form-label">Método de Pago</label>
             <select id="edit_metodo" class="form-select">
               <option value="Efectivo">Efectivo</option>
               <option value="ZELL">Zelle (ZELL)</option>
@@ -670,18 +670,18 @@
   <div class="modal-overlay" id="ticketModal">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">ðŸ§¾ Recibo de Compra</h3>
-        <button type="button" class="action-btn" onclick="closeTicketModal()">âœ•</button>
+        <h3 style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">🧾 Recibo de Compra</h3>
+        <button type="button" class="action-btn" onclick="closeTicketModal()">✕</button>
       </div>
       <div class="modal-body">
         <div id="ticketContent"></div>
 
         <div style="display:flex; gap:10px; margin-top:20px;">
           <button type="button" class="btn btn-success" style="flex:1;" onclick="sendWhatsApp()">
-            ðŸ’¬ Enviar WhatsApp
+            💬 Enviar WhatsApp
           </button>
           <button type="button" class="btn btn-secondary" onclick="printTicket()">
-            ðŸ–¨ï¸ Imprimir
+            🖨️ Imprimir
           </button>
         </div>
       </div>
@@ -692,8 +692,8 @@
   <div class="modal-overlay" id="inventoryModal">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="invModalTitle" style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">âž• Prenda en Inventario</h3>
-        <button type="button" class="action-btn" onclick="closeInventoryModal()">âœ•</button>
+        <h3 id="invModalTitle" style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">➕ Prenda en Inventario</h3>
+        <button type="button" class="action-btn" onclick="closeInventoryModal()">✕</button>
       </div>
       <div class="modal-body">
         <form id="inventoryForm">
@@ -701,11 +701,11 @@
           
           <div class="form-row">
             <div class="form-group">
-              <label class="form-label">CÃ³digo / SKU</label>
+              <label class="form-label">Código / SKU</label>
               <input type="text" id="inv_sku" class="form-input" placeholder="Ej. POL-001">
             </div>
             <div class="form-group">
-              <label class="form-label">CategorÃ­a</label>
+              <label class="form-label">Categoría</label>
               <input type="text" id="inv_categoria" class="form-input" placeholder="Polo, Sudadera..." value="Polo" required>
             </div>
           </div>
@@ -742,7 +742,7 @@
           </div>
 
           <div class="form-group">
-            <label class="form-label">Foto del Producto (Para catÃ¡logo y carrito)</label>
+            <label class="form-label">Foto del Producto (Para catálogo y carrito)</label>
             <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
               <input type="file" id="inv_imagen_file" class="form-input" accept="image/*" style="flex:1;">
               <input type="text" id="inv_imagen" class="form-input" placeholder="O pega ruta/URL de imagen..." style="flex:1;">
@@ -775,8 +775,8 @@
   <div class="modal-overlay" id="proveedorModal">
     <div class="modal-card">
       <div class="modal-header">
-        <h3 id="provModalTitle" style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">âž• Registrar Proveedor</h3>
-        <button type="button" class="action-btn" onclick="closeProveedorModal()">âœ•</button>
+        <h3 id="provModalTitle" style="font-family:var(--font-serif); font-size: 1.1rem; font-weight:700;">➕ Registrar Proveedor</h3>
+        <button type="button" class="action-btn" onclick="closeProveedorModal()">✕</button>
       </div>
       <div class="modal-body">
         <form id="proveedorForm">
@@ -789,7 +789,7 @@
 
           <div class="form-row">
             <div class="form-group">
-              <label class="form-label">Contacto / TelÃ©fono</label>
+              <label class="form-label">Contacto / Teléfono</label>
               <input type="text" id="prov_contacto" class="form-input" placeholder="Ej. 8094282906">
             </div>
             <div class="form-group">
@@ -816,7 +816,7 @@
 
           <div class="form-group">
             <label class="form-label">Notas Adicionales</label>
-            <input type="text" id="prov_notas" class="form-input" placeholder="Precios variables, atenciÃ³n...">
+            <input type="text" id="prov_notas" class="form-input" placeholder="Precios variables, atención...">
           </div>
 
           <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:20px;">
@@ -832,13 +832,13 @@
   <div class="modal-overlay" id="pdfSalesModal">
     <div class="modal-card" style="max-width: 520px;">
       <div class="modal-header">
-        <h3 style="font-family:var(--font-serif); font-size: 1.15rem; font-weight:700;">ðŸ“„ Reporte de Ventas en PDF</h3>
-        <button type="button" class="action-btn" onclick="closePdfModal()">âœ•</button>
+        <h3 style="font-family:var(--font-serif); font-size: 1.15rem; font-weight:700;">📄 Reporte de Ventas en PDF</h3>
+        <button type="button" class="action-btn" onclick="closePdfModal()">✕</button>
       </div>
       <div class="modal-body">
         <form id="formPdfSales" onsubmit="event.preventDefault(); submitPdfReport();">
           <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:16px;">
-            Selecciona el perÃ­odo de fechas para generar el documento formal de ventas listo para imprimir o guardar en PDF.
+            Selecciona el período de fechas para generar el documento formal de ventas listo para imprimir o guardar en PDF.
           </p>
 
           <div class="form-row">
@@ -852,15 +852,15 @@
             </div>
           </div>
 
-          <!-- Atajos rÃ¡pidos de fecha -->
+          <!-- Atajos rápidos de fecha -->
           <div style="margin-bottom:16px;">
-            <label class="form-label" style="font-size:0.75rem;">Atajos RÃ¡pidos:</label>
+            <label class="form-label" style="font-size:0.75rem;">Atajos Rápidos:</label>
             <div class="quick-date-chips">
-              <button type="button" class="date-chip" onclick="setPdfDateRange('hoy')">ðŸ“… Hoy</button>
-              <button type="button" class="date-chip" onclick="setPdfDateRange('semana')">ðŸ“… Esta Semana</button>
-              <button type="button" class="date-chip active" onclick="setPdfDateRange('mes')">ðŸ“… Este Mes</button>
-              <button type="button" class="date-chip" onclick="setPdfDateRange('ultimos30')">ðŸ“… Ãšltimos 30 dÃ­as</button>
-              <button type="button" class="date-chip" onclick="setPdfDateRange('todo')">ðŸ“… Todo el Historial</button>
+              <button type="button" class="date-chip" onclick="setPdfDateRange('hoy')">📅 Hoy</button>
+              <button type="button" class="date-chip" onclick="setPdfDateRange('semana')">📅 Esta Semana</button>
+              <button type="button" class="date-chip active" onclick="setPdfDateRange('mes')">📅 Este Mes</button>
+              <button type="button" class="date-chip" onclick="setPdfDateRange('ultimos30')">📅 Últimos 30 días</button>
+              <button type="button" class="date-chip" onclick="setPdfDateRange('todo')">📅 Todo el Historial</button>
             </div>
           </div>
 
@@ -875,14 +875,14 @@
           </div>
 
           <div style="background:var(--bg-surface-elevated); border:1px solid var(--border-color); border-radius:var(--radius-sm); padding:10px 14px; margin-top:14px; font-size:0.8rem; color:var(--text-muted); display:flex; align-items:center; gap:8px;">
-            <span>ðŸ’¡</span>
-            <span>Se abrirÃ¡ el reporte formateado en una nueva pestaÃ±a con la opciÃ³n directa de <strong>Guardar como PDF</strong> o imprimir.</span>
+            <span>💡</span>
+            <span>Se abrirá el reporte formateado en una nueva pestaña con la opción directa de <strong>Guardar como PDF</strong> o imprimir.</span>
           </div>
 
           <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:20px;">
             <button type="button" class="btn btn-secondary" onclick="closePdfModal()">Cancelar</button>
             <button type="submit" class="btn btn-primary btn-pdf" style="padding:10px 18px;">
-              âš¡ Generar y Abrir PDF
+              ⚡ Generar y Abrir PDF
             </button>
           </div>
         </form>
@@ -896,4 +896,3 @@
   <script src="assets/js/app.js?v=5"></script>
 </body>
 </html>
-

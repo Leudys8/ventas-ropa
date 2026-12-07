@@ -101,7 +101,7 @@ async function sbFetch(path, options = {}) {
   const url = `${SUPABASE_URL}/rest/v1/${path}`;
   const headers = {
     apikey: SUPABASE_KEY,
-    Authorization: `Bearer ${SUPABASE_KEY}`,
+    ...(SUPABASE_KEY.startsWith('eyJ') ? { Authorization: `Bearer ${SUPABASE_KEY}` } : {}),
     'Content-Type': 'application/json',
     Prefer: options.prefer || 'return=representation',
     ...(options.headers || {}),
@@ -132,7 +132,7 @@ async function uploadToSupabaseStorage(filename, buffer, contentType) {
     method: 'POST',
     headers: {
       apikey: SUPABASE_KEY,
-      Authorization: `Bearer ${SUPABASE_KEY}`,
+      ...(SUPABASE_KEY.startsWith('eyJ') ? { Authorization: `Bearer ${SUPABASE_KEY}` } : {}),
       'Content-Type': contentType || 'application/octet-stream',
       'x-upsert': 'true',
     },

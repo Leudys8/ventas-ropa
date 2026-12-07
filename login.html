@@ -1,10 +1,9 @@
-﻿
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Acceso al Sistema â€” T&B CLOTHING</title>
+  <title>Acceso al Sistema — T&B CLOTHING</title>
   <link rel="icon" type="image/png" href="assets/img/logo_white.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,205 +28,133 @@
       box-shadow: var(--shadow-xl);
       backdrop-filter: blur(12px);
     }
-    .auth-header {
-      text-align: center;
-      margin-bottom: 28px;
-    }
+    .auth-header { text-align: center; margin-bottom: 28px; }
     .auth-logo {
-      width: 72px;
-      height: 72px;
-      margin: 0 auto 14px;
-      display: block;
+      width: 72px; height: 72px; margin: 0 auto 14px; display: block;
       filter: drop-shadow(0 4px 12px rgba(197, 160, 89, 0.3));
     }
     .auth-title {
-      font-family: var(--font-serif);
-      font-size: 1.5rem;
-      letter-spacing: 0.08em;
-      color: var(--text-main);
-      margin-bottom: 6px;
+      font-family: var(--font-serif); font-size: 1.5rem; letter-spacing: 0.08em;
+      color: var(--text-main); margin-bottom: 6px;
     }
-    .auth-sub {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
+    .auth-sub { font-size: 0.85rem; color: var(--text-muted); }
     .auth-tabs {
-      display: flex;
-      background: var(--bg-surface-elevated);
-      border-radius: var(--radius-sm);
-      padding: 4px;
-      margin-bottom: 24px;
-      border: 1px solid var(--border-subtle);
+      display: flex; background: var(--bg-surface-elevated); border-radius: var(--radius-sm);
+      padding: 4px; margin-bottom: 24px; border: 1px solid var(--border-subtle);
     }
     .auth-tab-btn {
-      flex: 1;
-      padding: 10px;
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      font-weight: 700;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: var(--transition);
-      text-align: center;
+      flex: 1; padding: 10px; border: none; background: transparent; color: var(--text-muted);
+      font-size: 0.85rem; font-weight: 700; border-radius: 6px; cursor: pointer;
+      transition: var(--transition); text-align: center;
     }
-    .auth-tab-btn.active {
-      background: var(--accent-gold);
-      color: #000;
-      box-shadow: var(--shadow-sm);
-    }
+    .auth-tab-btn.active { background: var(--accent-gold); color: #000; box-shadow: var(--shadow-sm); }
     .auth-alert {
-      padding: 12px 14px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
-      margin-bottom: 20px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
+      padding: 12px 14px; border-radius: var(--radius-sm); font-size: 0.85rem;
+      margin-bottom: 20px; display: none; align-items: center; gap: 10px;
     }
     .auth-alert.error {
-      background: var(--danger-bg);
-      border: 1px solid var(--danger-border);
-      color: var(--danger);
-    }
-    .auth-alert.info {
-      background: var(--accent-gold-bg);
-      border: 1px solid var(--accent-gold-border);
-      color: var(--accent-gold);
+      display: flex; background: var(--danger-bg); border: 1px solid var(--danger-border); color: var(--danger);
     }
     .admin-hint-card {
-      margin-top: 24px;
-      padding: 14px;
-      border-radius: var(--radius-sm);
-      background: var(--bg-surface-elevated);
-      border: 1px dashed var(--accent-gold-border);
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      line-height: 1.5;
+      margin-top: 24px; padding: 14px; border-radius: var(--radius-sm);
+      background: var(--bg-surface-elevated); border: 1px dashed var(--accent-gold-border);
+      font-size: 0.78rem; color: var(--text-muted); line-height: 1.5;
     }
-    .admin-hint-card strong {
-      color: var(--accent-gold);
-    }
+    .admin-hint-card strong { color: var(--accent-gold); }
   </style>
 </head>
 <body>
-
   <div class="auth-container">
     <div class="auth-header">
-      <a href="index.php">
+      <a href="index.html">
         <img src="assets/img/logo_white.png" alt="T&B Logo" class="auth-logo">
       </a>
       <h1 class="auth-title">T&B CLOTHING</h1>
-      <p class="auth-sub">Boutique & Streetwear â€¢ Acceso al Sistema</p>
+      <p class="auth-sub">Boutique & Streetwear • Acceso al Sistema</p>
     </div>
 
-    
-      <div class="auth-alert error">
-        <span>ðŸ”’</span>
-        <span>Acceso restringido: Se requieren credenciales de administrador para ver la telemetrÃ­a y gestiÃ³n de ventas.</span>
-      </div>
-    
+    <div id="authAlert" class="auth-alert"></div>
 
-    
-      <div class="auth-alert error">
-        <span>âš ï¸</span>
-        <span></span>
-      </div>
-    
-
-    <!-- Tabs selector -->
     <div class="auth-tabs">
-      <button type="button" class="auth-tab-btn " onclick="switchAuthTab('login')">
-        Iniciar SesiÃ³n
-      </button>
-      <button type="button" class="auth-tab-btn " onclick="switchAuthTab('register')">
-        Crear Cuenta Cliente
-      </button>
+      <button type="button" class="auth-tab-btn active" onclick="switchAuthTab('login')">Iniciar Sesión</button>
+      <button type="button" class="auth-tab-btn" onclick="switchAuthTab('register')">Crear Cuenta Cliente</button>
     </div>
 
-    <!-- Panel Iniciar SesiÃ³n -->
-    <form id="formLogin" method="POST" action="login.php" style="">
-      <input type="hidden" name="action" value="login">
-
+    <form id="formLogin">
       <div class="form-group" style="margin-bottom:16px;">
-        <label class="form-label">Correo ElectrÃ³nico</label>
-        <input type="email" name="email" class="form-input" placeholder="ejemplo@correo.com" required autofocus>
+        <label class="form-label">Correo Electrónico</label>
+        <input type="email" id="loginEmail" class="form-input" placeholder="ejemplo@correo.com" required autofocus>
       </div>
-
       <div class="form-group" style="margin-bottom:20px;">
-        <label class="form-label">ContraseÃ±a</label>
-        <input type="password" name="password" class="form-input" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required>
+        <label class="form-label">Contraseña</label>
+        <input type="password" id="loginPass" class="form-input" placeholder="••••••••" required>
       </div>
-
       <button type="submit" class="btn btn-primary btn-block" style="padding:13px; font-weight:800; font-size:0.95rem;">
-        âš¡ Entrar al Sistema
+        ⚡ Entrar al Sistema
       </button>
     </form>
 
-    <!-- Panel Registrarse -->
-    <form id="formRegister" method="POST" action="login.php" style="">
-      <input type="hidden" name="action" value="register">
-
+    <form id="formRegister" style="display:none;">
       <div class="form-group" style="margin-bottom:14px;">
         <label class="form-label">Nombre Completo</label>
-        <input type="text" name="nombre" class="form-input" placeholder="Ej. Solin PÃ©rez" required>
+        <input type="text" id="regNombre" class="form-input" placeholder="Ej. Solin Pérez" required>
       </div>
-
       <div class="form-group" style="margin-bottom:14px;">
-        <label class="form-label">Correo ElectrÃ³nico</label>
-        <input type="email" name="email" class="form-input" placeholder="cliente@correo.com" required>
+        <label class="form-label">Correo Electrónico</label>
+        <input type="email" id="regEmail" class="form-input" placeholder="cliente@correo.com" required>
       </div>
-
       <div class="form-row" style="margin-bottom:14px;">
         <div class="form-group">
-          <label class="form-label">TelÃ©fono / WhatsApp</label>
-          <input type="text" name="telefono" class="form-input" placeholder="809-000-0000">
+          <label class="form-label">Teléfono / WhatsApp</label>
+          <input type="text" id="regTel" class="form-input" placeholder="809-000-0000">
         </div>
         <div class="form-group">
           <label class="form-label">Ciudad</label>
-          <input type="text" name="ciudad" class="form-input" placeholder="Santo Domingo">
+          <input type="text" id="regCiudad" class="form-input" placeholder="Santo Domingo">
         </div>
       </div>
-
       <div class="form-group" style="margin-bottom:14px;">
-        <label class="form-label">DirecciÃ³n de Entrega</label>
-        <input type="text" name="direccion" class="form-input" placeholder="Calle, sector o referencia">
+        <label class="form-label">Dirección de Entrega</label>
+        <input type="text" id="regDir" class="form-input" placeholder="Calle, sector o referencia">
       </div>
-
       <div class="form-group" style="margin-bottom:20px;">
-        <label class="form-label">Crear ContraseÃ±a (mÃ­n. 6 caracteres)</label>
-        <input type="password" name="password" class="form-input" minlength="6" placeholder="â€¢â€¢â€¢â€¢â€¢â€¢â€¢â€¢" required>
+        <label class="form-label">Crear Contraseña (mín. 6 caracteres)</label>
+        <input type="password" id="regPass" class="form-input" minlength="6" placeholder="••••••••" required>
       </div>
-
       <button type="submit" class="btn btn-primary btn-block" style="padding:13px; font-weight:800; font-size:0.95rem;">
-        ðŸ›ï¸ Registrarse y Comprar
+        🛍️ Registrarse y Comprar
       </button>
     </form>
 
-    <!-- Ayuda de Credenciales Admin Inicial -->
     <div class="admin-hint-card">
-      <div style="font-weight:700; color:var(--text-main); margin-bottom:4px;">ðŸ”‘ Credenciales de Administrador por defecto:</div>
+      <div style="font-weight:700; color:var(--text-main); margin-bottom:4px;">🔑 Credenciales de Administrador por defecto:</div>
       <div>Usuario: <strong>admin@tbclothing.com</strong></div>
-      <div>ContraseÃ±a: <strong>admin123</strong></div>
-      <div style="margin-top:6px; font-size:0.75rem; color:var(--text-dim);">
-        * Los clientes se registran con su propio correo para ver sus compras y guardar direcciones.
-      </div>
+      <div>Contraseña: <strong>admin123</strong></div>
     </div>
 
     <div style="text-align:center; margin-top:20px;">
-      <a href="index.php" style="color:var(--accent-gold); font-size:0.85rem; text-decoration:none; font-weight:600;">
-        â† Volver a la Tienda PÃºblica
+      <a href="index.html" style="color:var(--accent-gold); font-size:0.85rem; text-decoration:none; font-weight:600;">
+        ← Volver a la Tienda Pública
       </a>
     </div>
   </div>
 
   <script>
+    const alertBox = document.getElementById('authAlert');
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('error') === 'admin_required') {
+      showAlert('🔒 Acceso restringido: Se requieren credenciales de administrador.');
+    }
+
+    function showAlert(msg) {
+      alertBox.textContent = msg;
+      alertBox.className = 'auth-alert error';
+    }
+
     function switchAuthTab(tab) {
       const formLogin = document.getElementById('formLogin');
       const formRegister = document.getElementById('formRegister');
       const tabBtns = document.querySelectorAll('.auth-tab-btn');
-
       if (tab === 'login') {
         formLogin.style.display = 'block';
         formRegister.style.display = 'none';
@@ -240,7 +167,64 @@
         tabBtns[1].classList.add('active');
       }
     }
+
+    (async () => {
+      try {
+        const res = await fetch('api.php?action=auth_me');
+        const json = await res.json();
+        if (json.logged_in && json.user) {
+          window.location.href = json.user.rol === 'admin' ? 'admin.html' : 'index.html';
+        }
+      } catch {}
+    })();
+
+    document.getElementById('formLogin').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        const res = await fetch('api.php?action=auth_login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: document.getElementById('loginEmail').value.trim(),
+            password: document.getElementById('loginPass').value
+          })
+        });
+        const json = await res.json();
+        if (json.success) {
+          window.location.href = json.user.rol === 'admin' ? 'admin.html' : 'index.html';
+        } else {
+          showAlert('⚠️ ' + (json.error || 'Error al iniciar sesión'));
+        }
+      } catch {
+        showAlert('⚠️ Error de conexión con el servidor');
+      }
+    });
+
+    document.getElementById('formRegister').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      try {
+        const res = await fetch('api.php?action=auth_register', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            nombre: document.getElementById('regNombre').value.trim(),
+            email: document.getElementById('regEmail').value.trim(),
+            telefono: document.getElementById('regTel').value.trim(),
+            ciudad: document.getElementById('regCiudad').value.trim(),
+            direccion: document.getElementById('regDir').value.trim(),
+            password: document.getElementById('regPass').value
+          })
+        });
+        const json = await res.json();
+        if (json.success) {
+          window.location.href = 'index.html';
+        } else {
+          showAlert('⚠️ ' + (json.error || 'No se pudo crear la cuenta'));
+        }
+      } catch {
+        showAlert('⚠️ Error de conexión con el servidor');
+      }
+    });
   </script>
 </body>
 </html>
-
