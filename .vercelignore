@@ -1,0 +1,4 @@
+*.php
+data/
+iniciar_sistema.bat
+supabase_schema.sql

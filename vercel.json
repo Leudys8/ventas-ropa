@@ -1,9 +1,9 @@
 {
   "version": 2,
   "rewrites": [
-    { "source": "/api.php", "destination": "/api/index.js" },
+    { "source": "/api.php", "destination": "/api/index" },
     { "source": "/admin.php", "destination": "/admin.html" },
     { "source": "/login.php", "destination": "/login.html" },
-    { "source": "/logout.php", "destination": "/api/index.js?action=auth_logout_redirect" }
+    { "source": "/logout.php", "destination": "/api/index?action=auth_logout_redirect" }
   ]
 }
