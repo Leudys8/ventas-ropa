@@ -1,6 +1,7 @@
 -- ============================================================================
--- T&B CLOTHING - Esquema de Base de Datos para Supabase (PostgreSQL)
--- Pega y ejecuta este script en Supabase -> SQL Editor -> New Query -> Run
+-- T&B CLOTHING - Esquema Completo para Supabase (100% compatible con SQLite)
+-- Si ya creaste las tablas antes, ejecuta la sección "ACTUALIZACIÓN" de abajo
+-- o borra las tablas anteriores y corre este script completo.
 -- ============================================================================
 
 -- 1. Tabla de Usuarios
@@ -9,14 +10,13 @@ CREATE TABLE IF NOT EXISTS usuarios (
   nombre TEXT NOT NULL,
   email TEXT UNIQUE NOT NULL,
   password_hash TEXT NOT NULL,
-  rol TEXT NOT NULL DEFAULT 'cliente', -- 'admin' | 'cliente'
+  rol TEXT NOT NULL DEFAULT 'cliente',
   telefono TEXT DEFAULT '',
   direccion TEXT DEFAULT '',
   ciudad TEXT DEFAULT 'Santo Domingo',
   created_at TIMESTAMPTZ DEFAULT NOW()
 );
 
--- Usuario Admin por defecto (admin@tbclothing.com / admin123)
 INSERT INTO usuarios (nombre, email, password_hash, rol)
 VALUES (
   'Administrador T&B',
@@ -40,6 +40,7 @@ CREATE TABLE IF NOT EXISTS inventario (
   precio_venta NUMERIC(12,2) NOT NULL DEFAULT 0,
   ganancia_unidad NUMERIC(12,2) NOT NULL DEFAULT 0,
   proveedor TEXT DEFAULT '',
+  notas TEXT DEFAULT '',
   created_at TIMESTAMPTZ DEFAULT NOW()
 );
 
@@ -47,20 +48,20 @@ CREATE TABLE IF NOT EXISTS inventario (
 CREATE TABLE IF NOT EXISTS ventas (
   id BIGSERIAL PRIMARY KEY,
   fecha DATE NOT NULL DEFAULT CURRENT_DATE,
+  n_venta INTEGER NOT NULL DEFAULT 1,
   cliente TEXT NOT NULL,
-  prenda TEXT NOT NULL,
   talla TEXT DEFAULT 'M',
+  prenda TEXT NOT NULL,
   cantidad INTEGER NOT NULL DEFAULT 1,
-  precio_unitario NUMERIC(12,2) NOT NULL DEFAULT 0,
-  total NUMERIC(12,2) NOT NULL DEFAULT 0,
-  costo_total NUMERIC(12,2) NOT NULL DEFAULT 0,
+  precio_costo NUMERIC(12,2) NOT NULL DEFAULT 0,
+  precio_venta NUMERIC(12,2) NOT NULL DEFAULT 0,
   ganancia NUMERIC(12,2) NOT NULL DEFAULT 0,
-  metodo_pago TEXT DEFAULT 'Efectivo',
   estado TEXT DEFAULT 'Pendiente',
-  anulada INTEGER NOT NULL DEFAULT 0,
+  metodo_pago TEXT DEFAULT 'Efectivo',
   notas TEXT DEFAULT '',
+  inventario_id BIGINT,
   usuario_id BIGINT REFERENCES usuarios(id) ON DELETE SET NULL,
-  tipo_origen TEXT DEFAULT 'admin', -- 'admin' | 'web'
+  tipo_origen TEXT DEFAULT 'admin',
   direccion_envio TEXT DEFAULT '',
   telefono_cliente TEXT DEFAULT '',
   created_at TIMESTAMPTZ DEFAULT NOW()
@@ -73,6 +74,9 @@ CREATE TABLE IF NOT EXISTS gastos (
   categoria TEXT NOT NULL,
   descripcion TEXT DEFAULT '',
   monto NUMERIC(12,2) NOT NULL DEFAULT 0,
+  metodo_pago TEXT DEFAULT 'Efectivo',
+  proveedor TEXT DEFAULT '',
+  notas TEXT DEFAULT '',
   created_at TIMESTAMPTZ DEFAULT NOW()
 );
 
@@ -81,18 +85,40 @@ CREATE TABLE IF NOT EXISTS proveedores (
   id BIGSERIAL PRIMARY KEY,
   nombre TEXT NOT NULL,
   contacto TEXT DEFAULT '',
+  instagram TEXT DEFAULT '',
+  producto TEXT DEFAULT '',
+  condiciones TEXT DEFAULT '',
+  tiempo_entrega TEXT DEFAULT '',
   telefono TEXT DEFAULT '',
   categoria TEXT DEFAULT '',
   notas TEXT DEFAULT '',
   created_at TIMESTAMPTZ DEFAULT NOW()
 );
 
+-- ============================================================================
+-- ACTUALIZACIÓN AUTOMÁTICA (si ya habías ejecutado la versión anterior)
+-- ============================================================================
+ALTER TABLE inventario ADD COLUMN IF NOT EXISTS notas TEXT DEFAULT '';
+
+ALTER TABLE ventas ADD COLUMN IF NOT EXISTS n_venta INTEGER NOT NULL DEFAULT 1;
+ALTER TABLE ventas ADD COLUMN IF NOT EXISTS precio_costo NUMERIC(12,2) NOT NULL DEFAULT 0;
+ALTER TABLE ventas ADD COLUMN IF NOT EXISTS precio_venta NUMERIC(12,2) NOT NULL DEFAULT 0;
+ALTER TABLE ventas ADD COLUMN IF NOT EXISTS inventario_id BIGINT;
+
+ALTER TABLE gastos ADD COLUMN IF NOT EXISTS metodo_pago TEXT DEFAULT 'Efectivo';
+ALTER TABLE gastos ADD COLUMN IF NOT EXISTS proveedor TEXT DEFAULT '';
+ALTER TABLE gastos ADD COLUMN IF NOT EXISTS notas TEXT DEFAULT '';
+
+ALTER TABLE proveedores ADD COLUMN IF NOT EXISTS instagram TEXT DEFAULT '';
+ALTER TABLE proveedores ADD COLUMN IF NOT EXISTS producto TEXT DEFAULT '';
+ALTER TABLE proveedores ADD COLUMN IF NOT EXISTS condiciones TEXT DEFAULT '';
+ALTER TABLE proveedores ADD COLUMN IF NOT EXISTS tiempo_entrega TEXT DEFAULT '';
+
 -- 6. Bucket público para fotos de productos
 INSERT INTO storage.buckets (id, name, public)
 VALUES ('products', 'products', true)
 ON CONFLICT (id) DO NOTHING;
 
--- Política pública de lectura para el bucket 'products'
 DO $$
 BEGIN
   IF NOT EXISTS (
@@ -103,8 +129,7 @@ BEGIN
   END IF;
 END $$;
 
--- Permisos para el backend (service_role) sobre todas las tablas y secuencias
+-- 7. Permisos para service_role
 GRANT USAGE ON SCHEMA public TO service_role;
 GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO service_role;
 GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO service_role;
-
