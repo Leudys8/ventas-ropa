@@ -1,0 +1,1045 @@
+/* assets/css/store.css - Estilo Instagram Luxury Boutique & Carrito para T&B CLOTHING */
+
+:root {
+  --ig-gradient: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  --ig-blue: #0095f6;
+  --ig-blue-hover: #1877f2;
+  --ig-black: #000000;
+  --ig-card-bg: #121212;
+  --ig-card-border: #262626;
+  --ig-text: #f5f5f5;
+  --ig-text-muted: #a8a8a8;
+  --ig-red: #ed4956;
+}
+
+body {
+  background-color: #000000 !important;
+  color: var(--ig-text);
+  margin: 0;
+  padding: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+/* ================================================= */
+/* INSTAGRAM PROFILE HEADER (LOOKBOOK / BIO)         */
+/* ================================================= */
+.ig-profile-section {
+  max-width: 1200px;
+  margin: 28px auto 16px;
+  padding: 0 16px;
+}
+
+.ig-profile-card {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--ig-card-border);
+}
+
+.ig-profile-avatar-wrap {
+  flex-shrink: 0;
+}
+
+.ig-profile-avatar-ring {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  padding: 3px;
+  background: var(--ig-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(225, 48, 108, 0.35);
+}
+
+.ig-profile-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #000000;
+  border: 3px solid #000000;
+  object-fit: cover;
+}
+
+.ig-profile-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ig-profile-top-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ig-profile-handle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.ig-profile-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-ig-follow {
+  background: var(--ig-blue);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-ig-follow:hover {
+  background: var(--ig-blue-hover);
+}
+
+.btn-ig-msg {
+  background: #262626;
+  color: #fff;
+  border: 1px solid #363636;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.btn-ig-msg:hover {
+  background: #333333;
+}
+
+.ig-profile-stats {
+  display: flex;
+  gap: 28px;
+  font-size: 0.95rem;
+  color: #f5f5f5;
+}
+.ig-profile-stats strong {
+  font-weight: 700;
+  color: #fff;
+}
+
+.ig-profile-bio {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #efefef;
+}
+.ig-profile-bio .bio-title {
+  font-weight: 700;
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 2px;
+}
+.ig-profile-bio .bio-category {
+  color: var(--ig-text-muted);
+  font-size: 0.82rem;
+  display: block;
+  margin-bottom: 4px;
+}
+.ig-profile-bio .bio-link {
+  color: #e0f1ff;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+.ig-profile-bio .bio-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .ig-profile-card {
+    gap: 20px;
+  }
+  .ig-profile-avatar-ring {
+    width: 86px;
+    height: 86px;
+  }
+  .ig-profile-stats {
+    gap: 16px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .ig-profile-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .ig-profile-top-row {
+    justify-content: center;
+  }
+  .ig-profile-stats {
+    justify-content: center;
+  }
+}
+
+/* Barra de Anuncios Superior */
+.top-announcement-bar {
+  background: #000000;
+  border-bottom: 1px solid var(--ig-card-border);
+  color: var(--accent-gold-light);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 8px 16px;
+  position: relative;
+  z-index: 100;
+}
+
+/* Header Estilo Instagram Feed */
+.store-header {
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--ig-card-border);
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  padding: 12px 24px;
+}
+
+.store-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.store-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.store-logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  padding: 2px;
+  background: var(--ig-gradient);
+}
+
+.store-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--ig-text);
+  line-height: 1.1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.verified-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  background: var(--ig-blue);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 0.65rem;
+  font-weight: 900;
+}
+
+.store-subtitle {
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+/* Acciones del Header */
+.store-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Botón Carrito Estilo Bolsa de Instagram */
+.btn-cart-trigger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #181818;
+  border: 1px solid var(--ig-card-border);
+  color: var(--ig-text);
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-cart-trigger:hover {
+  background: #242424;
+  border-color: #383838;
+}
+
+.cart-badge-count {
+  background: var(--ig-red);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(237, 73, 86, 0.6);
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.cart-badge-count.bounce {
+  transform: scale(1.3);
+}
+
+/* ================================================= */
+/* HISTORIAS / HIGHLIGHTS DE INSTAGRAM               */
+/* ================================================= */
+.ig-stories-section {
+  max-width: 1200px;
+  margin: 18px auto 8px;
+  padding: 0 16px;
+}
+
+.ig-stories-scroll {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 6px 4px 14px;
+  scrollbar-width: none;
+}
+.ig-stories-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.ig-story-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s;
+}
+
+.ig-story-item:hover {
+  transform: scale(1.04);
+}
+
+.ig-story-ring {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  padding: 2.5px;
+  background: var(--ig-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ig-story-ring.active-cat {
+  box-shadow: 0 0 12px rgba(225, 48, 108, 0.8);
+}
+
+.ig-story-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #000;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  overflow: hidden;
+}
+
+.ig-story-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ig-story-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--ig-text);
+  max-width: 72px;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Barra de Búsqueda y Filtros */
+.catalog-toolbar {
+  max-width: 1200px;
+  margin: 12px auto 20px;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toolbar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.size-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.size-pill-btn {
+  background: #181818;
+  border: 1px solid var(--ig-card-border);
+  color: var(--ig-text-muted);
+  width: 38px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.size-pill-btn:hover {
+  background: #262626;
+  color: #fff;
+}
+
+.size-pill-btn.active {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+/* ================================================= */
+/* FEED DE PRODUCTOS ESTILO INSTAGRAM POST           */
+/* ================================================= */
+.products-grid {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.ig-post-card {
+  background: var(--ig-card-bg);
+  border: 1px solid var(--ig-card-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.ig-post-card:hover {
+  border-color: #383838;
+}
+
+/* Cabecera del Post */
+.ig-post-header {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ig-post-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ig-user-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  padding: 1.5px;
+  background: var(--ig-gradient);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ig-user-avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #000;
+}
+
+.ig-username-text {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ig-text);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ig-post-location {
+  font-size: 0.7rem;
+  color: var(--ig-text-muted);
+}
+
+.ig-post-dots {
+  color: var(--ig-text-muted);
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* Imagen del Producto en el Post (Formato Instagram 1:1 o 4:5) */
+.ig-post-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #070709;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.ig-post-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.ig-post-media:hover img {
+  transform: scale(1.02);
+}
+
+/* Placeholder elegante cuando no hay imagen subida */
+.ig-media-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 50%, #20180d 0%, #0a0a0c 80%);
+  color: var(--accent-gold);
+  padding: 20px;
+  text-align: center;
+}
+
+.ig-media-placeholder-icon {
+  font-size: 3.5rem;
+  margin-bottom: 8px;
+  filter: drop-shadow(0 4px 12px rgba(197, 160, 89, 0.4));
+}
+
+.ig-media-placeholder-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+/* Tag de Instagram Shopping flotante en la foto */
+.ig-shopping-tag {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+/* Barra de Acciones del Post (Like, Comment, Share, Save) */
+.ig-post-actions-bar {
+  padding: 10px 14px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ig-actions-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ig-icon-btn {
+  background: transparent;
+  border: none;
+  color: var(--ig-text);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 2px;
+  transition: transform 0.15s, color 0.15s;
+}
+
+.ig-icon-btn:hover {
+  transform: scale(1.15);
+}
+
+.ig-icon-btn.liked {
+  color: var(--ig-red);
+}
+
+/* Likes & Caption */
+.ig-post-content {
+  padding: 6px 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ig-likes-count {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ig-text);
+}
+
+.ig-caption {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ig-text);
+}
+
+.ig-caption strong {
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.ig-price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 4px 0 8px;
+  padding: 8px 10px;
+  background: #181818;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--ig-card-border);
+}
+
+.ig-price-tag {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--accent-gold);
+}
+
+/* Selector de Tallas en el Post */
+.ig-size-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.ig-size-chip {
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: #1a1a1a;
+  border: 1px solid var(--ig-card-border);
+  color: var(--ig-text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.ig-size-chip:hover {
+  background: #282828;
+  color: #fff;
+}
+
+.ig-size-chip.selected {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+/* Botón Añadir a la Bolsa / Instagram Shop */
+.btn-ig-buy {
+  width: 100%;
+  padding: 11px;
+  border-radius: var(--radius-sm);
+  background: var(--ig-blue);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.btn-ig-buy:hover {
+  background: var(--ig-blue-hover);
+}
+
+/* ================================================= */
+/* CARRITO SLIDE-OVER ESTILO INSTAGRAM DIRECT/SHOP   */
+/* ================================================= */
+.cart-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.3s;
+}
+
+.cart-drawer-backdrop.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  max-width: 440px;
+  background: #000000;
+  border-left: 1px solid var(--ig-card-border);
+  z-index: 1001;
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  display: flex;
+  flex-direction: column;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.8);
+}
+
+.cart-drawer-backdrop.active .cart-drawer {
+  transform: translateX(0);
+}
+
+.cart-drawer-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--ig-card-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-drawer-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ig-text);
+}
+
+.cart-drawer-close {
+  background: transparent;
+  border: none;
+  color: var(--ig-text-muted);
+  font-size: 1.4rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.cart-drawer-close:hover {
+  color: #fff;
+}
+
+.cart-items-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cart-empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--ig-text-muted);
+}
+
+.cart-empty-icon {
+  font-size: 3.5rem;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.cart-item-row {
+  background: var(--ig-card-bg);
+  border: 1px solid var(--ig-card-border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cart-item-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #181818;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--ig-card-border);
+}
+
+.cart-item-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-name {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: var(--ig-text);
+  margin-bottom: 3px;
+}
+
+.cart-item-meta {
+  font-size: 0.72rem;
+  color: var(--ig-text-muted);
+  margin-bottom: 5px;
+}
+
+.cart-item-price {
+  font-weight: 800;
+  color: var(--accent-gold);
+  font-size: 0.875rem;
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.qty-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  background: #242424;
+  border: 1px solid var(--ig-card-border);
+  color: #fff;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.qty-btn:hover {
+  background: #383838;
+}
+
+.qty-display {
+  font-size: 0.85rem;
+  font-weight: 700;
+  min-width: 18px;
+  text-align: center;
+}
+
+.cart-item-remove {
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  cursor: pointer;
+  padding: 4px;
+  font-size: 0.95rem;
+}
+
+.cart-item-remove:hover {
+  color: var(--ig-red);
+}
+
+.cart-drawer-footer {
+  border-top: 1px solid var(--ig-card-border);
+  padding: 18px 20px;
+  background: #000000;
+}
+
+.cart-summary-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: var(--ig-text-muted);
+}
+
+.cart-summary-line.total {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #fff;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--ig-card-border);
+}
+
+.cart-summary-line.total .total-amount {
+  color: var(--accent-gold);
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+}
+
+.btn-checkout-proceed {
+  width: 100%;
+  padding: 13px;
+  border-radius: var(--radius-sm);
+  background: var(--ig-blue);
+  color: #fff;
+  font-size: 0.925rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: var(--transition);
+}
+
+.btn-checkout-proceed:hover {
+  background: var(--ig-blue-hover);
+}
+
+/* Footer de la Tienda */
+.store-footer {
+  background: #000000;
+  border-top: 1px solid var(--ig-card-border);
+  padding: 40px 24px 24px;
+  margin-top: auto;
+}
+
+.store-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.footer-brand-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-bottom-bar {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--ig-card-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+}
+
+.footer-admin-link {
+  color: var(--text-dim);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s;
+}
+
+.footer-admin-link:hover {
+  color: var(--accent-gold);
+}
+
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+}

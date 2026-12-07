@@ -1,0 +1,6 @@
+data/ventas.sqlite
+data/sessions/
+cloudflared.exe
+.env
+.vercel
+node_modules/

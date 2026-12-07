@@ -1,0 +1,6 @@
+# Deny direct web access to all database and session files
+Require all denied
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>

@@ -1,0 +1,671 @@
+﻿{
+    "inventory":  [
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK SINNER",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  "BLANCO",
+                          "costo":  1350,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK MOTO",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "MORADO",
+                          "costo":  1350,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK FEARLESS",
+                          "categoria":  "Polo",
+                          "talla":  "XL",
+                          "color":  "negro con azul",
+                          "costo":  1350,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MIXES EMOTION",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  "BLANCO",
+                          "costo":  1350,
+                          "stock":  1,
+                          "precio_venta":  2300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "VAREALL DAY",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "ROSADO",
+                          "costo":  1350,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "S",
+                          "color":  "NEGRO con azul",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "RED CROPPET",
+                          "categoria":  "Polo",
+                          "talla":  "S",
+                          "color":  "NEGRO CON ROJO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORL BOXING",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "NEGRA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3000,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORL BOXING",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "NEGRA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORL BOXING",
+                          "categoria":  "Sudadera",
+                          "talla":  "L",
+                          "color":  "NEGRA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORL BOXING",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "NEGRA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORL BOXING",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "NEGRA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORLD",
+                          "categoria":  "Polo",
+                          "talla":  "2XL",
+                          "color":  "VERDE",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "CREMA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3000,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "CREMA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "CREMA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "EVIL RACER",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  [
+                                        [
+
+                                        ]
+                                    ],
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "EVIL RACER",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  [
+                                        [
+
+                                        ]
+                                    ],
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "DIVINITY",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "DIVINITY",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "BLANCO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK DEPARTMENT",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "BLANCO ROSADO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3000,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK DEPARTMENT",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  "BLANCO ROSADO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  [
+                                         [
+
+                                         ]
+                                     ],
+                          "categoria":  "Sudadera",
+                          "talla":  "L",
+                          "color":  "NEGRO CON AZUL",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "S",
+                          "color":  "PSACE DRAST NEGRO CON AZUL",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "S",
+                          "color":  "FAITH OVER FEAR",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "FAITH OVER FEAR",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  "FAITH OVER FEAR",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK MTO CLUB",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  [
+                                        [
+
+                                        ]
+                                    ],
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "LIZO NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "LIZO GRIS",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "LIZO ROSADO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "BLANCO CON CARTA",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "SMOKE",
+                          "prenda":  "UNDRTD",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "DIVINITY",
+                          "categoria":  "Polo",
+                          "talla":  "S",
+                          "color":  "BLANCO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "DIVINITY",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "BLANCO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "DIVINITY",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "DIVINITY",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "ROJA",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "RMRJNZ",
+                          "categoria":  "Sudadera",
+                          "talla":  "S",
+                          "color":  [
+                                        [
+
+                                        ]
+                                    ],
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  0,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "BLANCO ALGEN VENDADO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "PSACE DRAST NEGRO CON AZUL",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "M",
+                          "color":  "PARTY CLUB",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK DEPARTMENT",
+                          "categoria":  "Sudadera",
+                          "talla":  "L",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK DEPARTMENT",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3300,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "CREMA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK WORL BOXING",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "NEGRA CON AMARILLO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "SWITCH",
+                          "categoria":  "Camiseta",
+                          "talla":  "S",
+                          "color":  "NEGRO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "SWITCH",
+                          "categoria":  "Camiseta",
+                          "talla":  "S",
+                          "color":  "BLANCO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "MAJESTIK DEPARTMENT",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "ROSADA CON BLANCO",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  "PSACE DRAST NEGRO CON AZUL",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "UNDRTD",
+                          "categoria":  "Polo",
+                          "talla":  "S",
+                          "color":  "FUTURE",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Polo",
+                          "talla":  "L",
+                          "color":  "N CON CALAVERAS",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  2700,
+                          "proveedor":  "",
+                          "notas":  ""
+                      },
+                      {
+                          "sku":  "",
+                          "prenda":  "BKYS",
+                          "categoria":  "Sudadera",
+                          "talla":  "M",
+                          "color":  "CREMA MANGA NEGRA",
+                          "costo":  1200,
+                          "stock":  1,
+                          "precio_venta":  3500,
+                          "proveedor":  "",
+                          "notas":  ""
+                      }
+                  ],
+    "proveedores":  [
+                        {
+                            "nombre":  "ROYWEAR",
+                            "contacto":  "8092505587",
+                            "instagram":  "ROYWEAR",
+                            "producto":  "OVERSIZE CALIDA QUALITY",
+                            "condiciones":  "5G",
+                            "tiempo_entrega":  "3 A 5 HORAS",
+                            "notas":  "SU PRECIOS SON VARIABLES"
+                        }
+                    ]
+}

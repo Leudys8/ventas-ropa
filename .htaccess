@@ -1,0 +1,17 @@
+# T&B Clothing - Apache Web Security Configuration
+Options -Indexes
+
+# Protect sensitive extensions from direct download
+<FilesMatch "\.(sqlite|sqlite3|db|json|bat|log|env|git.*)$">
+    Require all denied
+    <IfModule !mod_authz_core.c>
+        Order deny,allow
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Protect data directory
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^data/ - [F,L]
+</IfModule>
